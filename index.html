@@ -3,136 +3,544 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="La'Mon Bliss - developer portfolio">
-    <title>La'Mon Bliss | Developer Portfolio</title>
+    <meta name="description" content="La'Mon Bliss: applied AI engineer, engineering lead, and infrastructure specialist. Leads a three-person development team; builds multi-agent LLM pipelines, generative media tooling, and cloud services; 11 years of enterprise IT.">
+    <meta property="og:title" content="La'Mon Bliss | Applied AI &amp; Infrastructure">
+    <meta property="og:description" content="Multi-agent LLM pipelines, LLM-backed SaaS services, generative media tooling, and 11 years of enterprise infrastructure.">
+    <meta property="og:image" content="images/profilepic.jpg">
+    <title>La'Mon Bliss | Applied AI &amp; Infrastructure Engineer</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <header class="site-header">
         <div class="container nav-wrapper">
             <a class="site-title" href="#home">La'Mon Bliss</a>
             <nav aria-label="Main navigation">
                 <ul class="nav-list">
-                    <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
+                    <li><a href="#ai">AI Work</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main>
+    <main id="main">
+        <!-- HERO -->
         <section id="home" class="hero">
             <div class="container hero-content">
                 <div>
-                    <p class="eyebrow">Developer Portfolio</p>
+                    <p class="eyebrow">Applied AI Engineer &middot; Engineering Lead &middot; Infrastructure Specialist</p>
                     <h1>Hello, I’m <span>La'Mon Bliss</span>.</h1>
                     <p class="hero-text">
-                        I’m a technical consultant and infrastructure engineer with over a decade in IT, now sharpening my software development skills through a Computer Science degree at Full Sail University. I enjoy building practical, well structured programs, from production cloud services to console applications, and turning messy problems into clean, working code.
+                        I build systems that put large language models to work, and I lead the three-person development team that ships them: multi-agent pipelines with review gates, LLM-backed SaaS services, and generative media tooling. Underneath that is eleven years in IT, including enterprise virtualization support at VMware and healthcare imaging systems at Philips, so I care as much about uptime, cost, and clean handoffs as I do about the model output.
+                    </p>
+                    <p class="hero-text">
+                        I hold an Associate’s degree in Computer Science (Front Range Community College, 2019, high honors) and I’m now completing a B.S. in Computer Science with an AI concentration at Full Sail University.
                     </p>
                     <div class="button-row">
-                        <a class="button primary" href="#projects">View My Projects</a>
+                        <a class="button primary" href="#projects">View Projects</a>
                         <a class="button secondary" href="assets/LaMonBliss_Resume.pdf" target="_blank" rel="noopener">View Résumé</a>
                     </div>
+                    <ul class="stat-row" aria-label="Highlights">
+                        <li><strong>11 yrs</strong><span>in IT and infrastructure</span></li>
+                        <li><strong>3-person</strong><span>dev team I lead as senior engineer</span></li>
+                        <li><strong>12-agent</strong><span>Claude crew in a solo production pipeline</span></li>
+                        <li><strong>600+</strong><span>P1/P2 cases a year as a VMware SME</span></li>
+                    </ul>
                 </div>
 
-                <img class="profile-image" src="images/profilepic.jpg" alt="La'Mon Bliss">
+                <img class="profile-image" src="images/profilepic.jpg" alt="Portrait of La'Mon Bliss">
             </div>
         </section>
 
+        <!-- ABOUT -->
         <section id="about" class="section">
             <div class="container narrow">
                 <p class="section-label">About Me</p>
-                <h2>Who I Am as a Developer</h2>
+                <h2>From keeping systems up to building what runs on them</h2>
                 <p>
-                    My path into development started on the operations side, keeping infrastructure and services running, which taught me to care about reliability and clean design. Over eleven years I grew from system administration into automation and building software, and I founded and now operate a production SaaS platform along the way. I am formalizing my computer science foundation at Full Sail, and the part of programming I enjoy most is taking a large, intimidating problem and breaking it into small pieces that each just work.
+                    I started on the operations side: an IT apprenticeship, then enterprise support for VMware ESXi, vCenter, and NSX, then consulting on PACS imaging systems for hospital networks. That work taught me to read logs before guessing, write the runbook after the fix, and design for the 2 a.m. failure instead of the demo.
+                </p>
+                <p>
+                    Since 2019 I’ve run Unlimited Bliss, LLC, where I build and operate cloud services and, more and more, AI systems. Today most of my engineering time goes into orchestrating LLM agents, writing the prompts and structured contracts that keep them reliable, and wiring generative models into real products. I also lead a small development team as its senior engineer: I route the work, review every pull request, and coach a mid-level and a junior developer. I earned my Associate’s in Computer Science in 2019, I’m formalizing the rest of the computer science behind my work in a B.S. at Full Sail, and I’m studying deep learning so I understand the models I depend on, not just their APIs.
+                </p>
+            </div>
+        </section>
+
+        <!-- LEADERSHIP -->
+        <section id="leadership" class="section alternate-background">
+            <div class="container">
+                <p class="section-label">Engineering Leadership</p>
+                <h2>How I run my development team</h2>
+                <p class="section-intro">
+                    I’m the senior engineer on a three-person team with a mid-level and a junior developer. We ship Visoa Grow Together, a multi-tenant childcare SaaS, along with other client and internal projects. I set the workflow, route the work, review the code, and make the final call on what merges.
                 </p>
 
-                <div class="skills-grid">
+                <div class="skill-groups">
                     <article class="info-card">
-                        <h3>Language</h3>
-                        <p>C++ with classes, objects, vectors, structs, and split header and source files</p>
+                        <h3>Delegation by skill level</h3>
+                        <p>Every GitHub issue gets sized against the real codebase before anyone picks it up. A scoring rubric then matches it to the developer whose level fits, so the junior dev gets work that stretches without stalling, and the hard or risky items come to me.</p>
                     </article>
-
                     <article class="info-card">
-                        <h3>Concepts</h3>
-                        <p>Object oriented design, input validation, file input and output, and refactoring into reusable helpers</p>
+                        <h3>Triage &amp; board management</h3>
+                        <p>I keep the team’s GitHub Projects boards current, with an agent that keeps issues and board status in sync with what actually shipped. Work moves issue → branch → PR, so priorities and progress stay visible to everyone.</p>
                     </article>
-
                     <article class="info-card">
-                        <h3>Tools &amp; Workflow</h3>
-                        <p>Visual Studio, Git and GitHub, branches and pull requests, and planning with GitHub issues</p>
+                        <h3>Code review &amp; quality gates</h3>
+                        <p>Each PR is checked against its linked issue’s acceptance criteria and has to pass CI. First-pass review is AI-assisted, but nothing merges without my final review, and business-impacting or high-risk changes are escalated to me instead of being approved automatically.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Mentoring</h3>
+                        <p>Reviews are tuned to the author: teaching mode for the junior developer, and concept-to-code bridging for the mid-level developer. At VMware I mentored junior support engineers and wrote runbooks that were adopted as global standards.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Process that learns</h3>
+                        <p>I built DelegationManager to run all of this. A decision ledger records each time I override a routing or review call, and those records feed back into the rubric and the developer profiles, so the process gets better with every sprint.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Ops habits, applied to a team</h3>
+                        <p>Eleven years of change management, incident response, and runbooks shape how I lead: small reviewed changes, clear ownership, written-down decisions, and a calm, log-first response when something breaks.</p>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section id="projects" class="section alternate-background">
+        <!-- AI SKILLS -->
+        <section id="ai" class="section">
+            <div class="container">
+                <p class="section-label">Applied AI &amp; Generative AI</p>
+                <h2>What I do with models</h2>
+                <p class="section-intro">
+                    I integrate and orchestrate models through APIs and self-hosted open models. I don’t train models yet; that’s what I’m studying now.
+                </p>
+
+                <div class="skill-groups">
+                    <article class="info-card">
+                        <h3>Prompt Engineering</h3>
+                        <p>System prompts, structured JSON output contracts, style bibles composed in code (character, location, and style blocks with negative prompts), and prompt-injection safeguards on agent inputs.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Agentic Orchestration</h3>
+                        <p>Multi-agent crews with role-specialized agents, ordered and parallel review gates, Claude Code subagents, and day-to-day work across Claude Code, Codex CLI, and Gemini CLI.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>LLM Integration</h3>
+                        <p>Claude and Gemini APIs plus Ollama-hosted Qwen and Gemma models. Retries with backoff, batch mode, vision inputs, and token, latency, and cost telemetry.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Generative Media</h3>
+                        <p>Image, video, voice, and music generation through APIs: Gemini image models, Midjourney, Kling (including reference-to-video and lip sync), and ElevenLabs.</p>
+                    </article>
+                    <article class="info-card studying">
+                        <h3>Currently Studying</h3>
+                        <p>Deep learning and ML fundamentals through my Full Sail B.S. in Computer Science (AI concentration) and self-study with Hugging Face and Boot.dev. PyTorch and TensorFlow are on the roadmap.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section id="skills" class="section alternate-background">
+            <div class="container">
+                <p class="section-label">Technical Skills</p>
+                <h2>Languages, frameworks &amp; infrastructure</h2>
+
+                <div class="skill-groups">
+                    <article class="info-card">
+                        <h3>Languages</h3>
+                        <p class="hint">Roughly in order of how much I use them</p>
+                        <ul class="tag-list">
+                            <li>TypeScript / JavaScript</li>
+                            <li>Python</li>
+                            <li>PHP</li>
+                            <li>C# / .NET</li>
+                            <li>SQL</li>
+                            <li>Bash / PowerShell</li>
+                            <li>C++ (coursework)</li>
+                            <li>HTML / CSS</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Frameworks &amp; Libraries</h3>
+                        <ul class="tag-list">
+                            <li>Node.js / Express</li>
+                            <li>FastAPI</li>
+                            <li>Next.js</li>
+                            <li>React</li>
+                            <li>Tailwind CSS</li>
+                            <li>Prisma</li>
+                            <li>SQLAlchemy</li>
+                            <li>WordPress plugins</li>
+                            <li>WPF</li>
+                            <li>xterm.js / WebSockets</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Data</h3>
+                        <ul class="tag-list">
+                            <li>PostgreSQL / PostGIS</li>
+                            <li>SQL Server</li>
+                            <li>SQLite</li>
+                            <li>Redis queues</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Cloud &amp; DevOps</h3>
+                        <ul class="tag-list">
+                            <li>Google Cloud (Cloud Run, Cloud SQL, Cloud Scheduler)</li>
+                            <li>Docker</li>
+                            <li>GitHub Actions</li>
+                            <li>pytest / Vitest / Playwright</li>
+                            <li>Nginx / SSL</li>
+                            <li>Stripe</li>
+                            <li>ffmpeg (NVENC)</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Infrastructure &amp; Ops</h3>
+                        <ul class="tag-list">
+                            <li>VMware ESXi / vCenter / NSX</li>
+                            <li>Linux (RHEL, Ubuntu, Debian)</li>
+                            <li>Windows Server / Active Directory</li>
+                            <li>Hyper-V</li>
+                            <li>Incident response &amp; RCA</li>
+                            <li>Healthcare PACS / DICOM / HL7</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Workflow</h3>
+                        <ul class="tag-list">
+                            <li>Git &amp; GitHub</li>
+                            <li>Issue → branch → PR</li>
+                            <li>Code review</li>
+                            <li>gh CLI / GitHub GraphQL</li>
+                            <li>Runbooks &amp; documentation</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Leadership &amp; Process</h3>
+                        <ul class="tag-list">
+                            <li>Team leadership</li>
+                            <li>Delegation by skill level</li>
+                            <li>Code review standards</li>
+                            <li>Mentoring</li>
+                            <li>Agile / issue-driven workflow</li>
+                            <li>GitHub Projects</li>
+                            <li>Change management</li>
+                            <li>Incident command</li>
+                            <li>Technical documentation</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
             <div class="container">
                 <p class="section-label">Featured Work</p>
                 <h2>Projects</h2>
                 <p class="section-intro">
-                    The project I built this term in COS119, showing how I plan, build, and refine a program over time.
+                    Most of this work lives in private repositories, so it’s described here rather than linked. Each card notes whether I built it solo, for a client, or with the team I lead.
                 </p>
 
+                <h3 class="group-heading">AI systems</h3>
                 <div class="project-grid">
                     <article class="project-card">
-                        <img src="images/formula-fusion-title.png" alt="Formula Fusion title screen with the game name in ASCII art and a water molecule drawn as H bonded to O bonded to H">
                         <div class="project-content">
-                            <p class="project-type">C++ Console Application</p>
-                            <h3>Formula Fusion</h3>
+                            <div class="badge-row">
+                                <span class="badge">Solo</span>
+                                <span class="badge muted">Private repo</span>
+                            </div>
+                            <p class="project-type">Multi-Agent Generative Media Pipeline</p>
+                            <h3>AI Short-Film Studio</h3>
                             <p>
-                                A console chemistry game built in C++ where you fuse elements to build known compounds and guess compounds from their formulas. It is backed by the full 118 element periodic table and a library of compounds, and it saves your high scores between runs. I built it over four weeks for COS119, planning each milestone with GitHub issues and version control.
+                                A production pipeline that takes a short film from story idea to published video, run by a crew of twelve role-specialized Claude agents: story developer, screenwriter, story editor, lore-keeper, visual director, editor, sound designer, audio engineer, packager, growth analyst, and more.
                             </p>
-
-                            <h4>Major Features</h4>
                             <ul>
-                                <li>Two game modes, Guess It and Build It, with quick or endless rounds and Easy, Medium, and Hard difficulty.</li>
-                                <li>A points and high score system that ranks the top ten by name and saves to a file so scores carry over between runs.</li>
-                                <li>Live ASCII molecule diagrams, a hint option, a How to Play screen, input validation, and a clear menu driven flow.</li>
+                                <li>Agents hand work forward through ordered and parallel review gates, so a script or cut doesn’t move on until the right reviewers sign off.</li>
+                                <li>Prompts are built from a structured style bible (character, location, and style blocks with negative prompts) composed in code, which keeps characters and look consistent across shots.</li>
+                                <li>Image generation with Gemini 3 Pro Image (“Nano Banana Pro”) and Midjourney V7; video with Kling 4.0 via API and fal.ai, including reference-to-video and lip sync; ElevenLabs for TTS, voice design, and music.</li>
+                                <li>About 3,900 lines of Python with pytest and GitHub Actions CI, Dockerized, GPU encoding with ffmpeg NVENC, and perceptual-hash matching to track generated assets.</li>
+                                <li>Built-in content and licensing guardrails, with AI disclosure applied on every upload.</li>
                             </ul>
+                            <ul class="tag-list small">
+                                <li>Claude</li><li>Python</li><li>Gemini</li><li>Kling</li><li>ElevenLabs</li><li>ffmpeg</li><li>Docker</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                            <h4>Tools &amp; Technologies</h4>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="badge-row">
+                                <span class="badge">Client project</span>
+                                <span class="badge muted">Private repo</span>
+                            </div>
+                            <p class="project-type">LLM-Backed SaaS Platform</p>
+                            <h3>Intell Marketer</h3>
                             <p>
-                                C++ (C++20), Visual Studio, Git and GitHub for version control, object oriented design across Element, Compound, and Game classes, vectors and structs, and file input and output.
+                                An AI marketing-automation SaaS: a WordPress plugin backed by Cloud Run microservices that automates local-business marketing with multi-phase LLM pipelines.
                             </p>
+                            <ul>
+                                <li>LLM layer on Gemini 2.5 Flash with structured JSON outputs, retry and backoff, batch mode, vision inputs, and token, latency, and cost tracking.</li>
+                                <li>A four-phase site optimizer (competitor analysis → strategy → page generation) and a chained content pipeline: keyword → topic → article → title → meta → dedup → image prompt.</li>
+                                <li>Replaced an n8n workflow with a custom Python FastAPI workflow engine and Redis-queue worker (~15K lines).</li>
+                                <li>Previously served self-hosted open models (Qwen3, Qwen2.5, Gemma 3) through Ollama on Cloud Run, then consolidated onto Gemini to cut cost.</li>
+                                <li>Node/Express licensing, billing, and Google Business Profile gateway; React + Vite + Tailwind dashboard; PHP plugin (~36K lines); PostgreSQL/PostGIS on Cloud SQL; Cloud Scheduler; Stripe.</li>
+                            </ul>
+                            <ul class="tag-list small">
+                                <li>Gemini</li><li>Ollama</li><li>FastAPI</li><li>Node.js</li><li>PHP</li><li>React</li><li>Cloud Run</li><li>PostgreSQL</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                            <h4>Development Challenge</h4>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="badge-row">
+                                <span class="badge">Built &amp; lead</span>
+                                <span class="badge muted">Private repo</span>
+                            </div>
+                            <p class="project-type">AI-Assisted Engineering Management</p>
+                            <h3>DelegationManager</h3>
                             <p>
-                                As I kept adding features, both game modes ended up sharing the same steps for picking a random question and showing the result, and I found myself copying that code into two places. The trouble was that every change then meant editing both copies, which is exactly how bugs sneak in. I first tried keeping the two versions in sync by hand, but that got error prone fast. I fixed it by refactoring the shared logic into single helper functions, one round runner and one result function that both modes call, so that logic now lives in one place and I only have to fix it once.
+                                The system I built to manage my three-person development team. Agents handle triage and first-pass review; I make the calls.
                             </p>
+                            <ul>
+                                <li>Scout agents size GitHub issues against the actual codebase, and a scoring rubric routes each one to the developer whose skill level fits.</li>
+                                <li>A PR-review agent checks every PR against its issue’s acceptance criteria and adapts to the author: teaching mode for the junior developer, concept-to-code bridging for the mid-level.</li>
+                                <li>It never merges. High-risk or business-impacting changes are escalated to me, and I do the final review.</li>
+                                <li>A decision ledger records my overrides and feeds them back into the rubric and developer profiles; a board-keeper agent keeps GitHub Projects in sync.</li>
+                            </ul>
+                            <ul class="tag-list small">
+                                <li>Claude Code</li><li>Shell</li><li>gh CLI</li><li>GitHub GraphQL</li><li>GitHub Projects</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                            <img src="images/formula-fusion-gameplay.png" alt="Formula Fusion Guess It mode correctly identifying the formula H2O as Water and awarding ten points" style="width:100%; border-radius:8px; margin-top:6px;">
-
-                            <h4>What I Learned</h4>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="badge-row">
+                                <span class="badge">Solo</span>
+                                <span class="badge muted">Private repo</span>
+                            </div>
+                            <p class="project-type">Mobile PWA &middot; Remote Terminal</p>
+                            <h3>consoleUI</h3>
                             <p>
-                                This project taught me how to structure a program so it can keep growing without becoming fragile. Splitting features into small single purpose functions, separating my classes into header and source files, and using Git branches and pull requests for every change all kept the codebase easy to work in as it got bigger.
+                                A mobile progressive web app for running Windows terminal sessions remotely. It’s my daily hub for AI agent work (127 commits).
                             </p>
+                            <ul>
+                                <li>Node.js/Express with WebSockets, node-pty on ConPTY, and xterm.js in the browser.</li>
+                                <li>GPU remote-desktop streaming: ffmpeg ddagrab capture, h264_nvenc encoding, decoded in the browser with WebCodecs.</li>
+                                <li>Macros with wait-for-output steps, a system monitor, and a visualizer for Claude Code session transcripts.</li>
+                            </ul>
+                            <ul class="tag-list small">
+                                <li>Node.js</li><li>WebSockets</li><li>xterm.js</li><li>WebCodecs</li><li>ffmpeg</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
 
+                <h3 class="group-heading">Software engineering</h3>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="badge-row">
+                                <span class="badge">Senior engineer &middot; 3-person team</span>
+                                <span class="badge muted">Private repo</span>
+                            </div>
+                            <p class="project-type">Multi-Tenant SaaS</p>
+                            <h3>Visoa Grow Together</h3>
+                            <p>
+                                A multi-tenant childcare-management SaaS with a database per tenant, built by a team of three. I’m the senior engineer and lead the development workflow and code review; a teammate owns production.
+                            </p>
+                            <ul>
+                                <li>Route issues to the mid-level and junior developers by skill level and review their pull requests against each issue’s acceptance criteria before anything merges.</li>
+                                <li>Run an issue → branch → PR workflow gated by roughly 6,400 Vitest tests, Playwright, and GitHub Actions CI.</li>
+                                <li>Fixed tenant-scoping and parent-portal issues, and made settings persist correctly across the platform and tenant schemas.</li>
+                                <li>About 250 of the project’s 873 commits.</li>
+                            </ul>
+                            <ul class="tag-list small">
+                                <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind 4</li><li>Prisma 7</li><li>Stripe</li><li>Vitest</li>
+                            </ul>
                             <div class="project-links">
-                                <a class="text-link" href="https://github.com/LaMonBliss/COS119" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://youtu.be/CYzT_u92Io8" target="_blank" rel="noopener">Watch Demo</a>
+                                <a class="text-link" href="https://getvisoa.com" target="_blank" rel="noopener">Product Site</a>
                             </div>
                         </div>
                     </article>
 
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="badge-row">
+                                <span class="badge">Solo</span>
+                                <span class="badge muted">Prototype</span>
+                            </div>
+                            <p class="project-type">Desktop &middot; Systems</p>
+                            <h3>Locked In</h3>
+                            <p>
+                                A focus-tool prototype that blocks distractions at several layers of the system.
+                            </p>
+                            <ul>
+                                <li>C#/.NET 10 Windows Service with a WPF front end, talking over named pipes.</li>
+                                <li>TypeScript browser extension connected through native messaging.</li>
+                                <li>Linux pre-boot gatekeeper prototype built with mkosi and tested in QEMU.</li>
+                                <li>Used a red-team agent to attack the design and find bypasses before building further.</li>
+                            </ul>
+                            <ul class="tag-list small">
+                                <li>C#</li><li>.NET 10</li><li>WPF</li><li>TypeScript</li><li>Linux</li><li>QEMU</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="group-heading">Coursework</h3>
+                <article class="project-card feature-card">
+                    <img src="images/formula-fusion-title.png" alt="Formula Fusion title screen with the game name in ASCII art and a water molecule drawn as H bonded to O bonded to H">
+                    <div class="project-content">
+                        <div class="badge-row">
+                            <span class="badge">Solo</span>
+                            <span class="badge muted">Public repo</span>
+                        </div>
+                        <p class="project-type">C++ Console Application &middot; COS119</p>
+                        <h3>Formula Fusion</h3>
+                        <p>
+                            A console chemistry game built in C++ where you fuse elements to build known compounds and guess compounds from their formulas. It is backed by the full 118 element periodic table and a library of compounds, and it saves your high scores between runs. I built it over four weeks for COS119, planning each milestone with GitHub issues and version control.
+                        </p>
+
+                        <div class="feature-columns">
+                            <div>
+                                <h4>Major Features</h4>
+                                <ul>
+                                    <li>Two game modes, Guess It and Build It, with quick or endless rounds and Easy, Medium, and Hard difficulty.</li>
+                                    <li>A points and high score system that ranks the top ten by name and saves to a file so scores carry over between runs.</li>
+                                    <li>Live ASCII molecule diagrams, a hint option, a How to Play screen, input validation, and a clear menu driven flow.</li>
+                                </ul>
+
+                                <h4>Tools &amp; Technologies</h4>
+                                <p>
+                                    C++ (C++20), Visual Studio, Git and GitHub for version control, object oriented design across Element, Compound, and Game classes, vectors and structs, and file input and output.
+                                </p>
+                            </div>
+                            <div>
+                                <h4>Development Challenge</h4>
+                                <p>
+                                    As I kept adding features, both game modes ended up sharing the same steps for picking a random question and showing the result, and I found myself copying that code into two places. The trouble was that every change then meant editing both copies, which is exactly how bugs sneak in. I first tried keeping the two versions in sync by hand, but that got error prone fast. I fixed it by refactoring the shared logic into single helper functions, one round runner and one result function that both modes call, so that logic now lives in one place and I only have to fix it once.
+                                </p>
+                            </div>
+                        </div>
+
+                        <img class="inline-shot" src="images/formula-fusion-gameplay.png" alt="Formula Fusion Guess It mode correctly identifying the formula H2O as Water and awarding ten points">
+
+                        <h4>What I Learned</h4>
+                        <p>
+                            This project taught me how to structure a program so it can keep growing without becoming fragile. Splitting features into small single purpose functions, separating my classes into header and source files, and using Git branches and pull requests for every change all kept the codebase easy to work in as it got bigger.
+                        </p>
+
+                        <div class="project-links">
+                            <a class="text-link" href="https://github.com/LaMonBliss/COS119" target="_blank" rel="noopener">View Repository</a>
+                            <a class="text-link" href="https://youtu.be/CYzT_u92Io8" target="_blank" rel="noopener">Watch Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <h3 class="group-heading">Other projects</h3>
+                <ul class="mini-list">
+                    <li><strong>StudyBot</strong>: a self-hosted Leitner flashcard and quiz app (Python, Docker) with an inbox that AI agents drop study material into, guarded against prompt injection.</li>
+                    <li><strong>BudgetBot9000</strong>: a self-hosted personal finance tracker built with FastAPI, SQLAlchemy, and APScheduler.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section alternate-background">
+            <div class="container narrow">
+                <p class="section-label">Experience</p>
+                <h2>Eleven years in IT</h2>
+
+                <ol class="timeline">
+                    <li>
+                        <p class="timeline-date">2019 – Present</p>
+                        <h3>Founder &amp; Lead Engineer, Unlimited Bliss, LLC</h3>
+                        <p>Build and operate production cloud services on Google Cloud (Cloud Run, Docker, Nginx, OAuth 2.0, Stripe) and AI systems that orchestrate LLM agents and generative models.</p>
+                        <p>Lead a three-person development team as senior engineer: route issues by skill level, run GitHub Projects boards, review every pull request against acceptance criteria and CI, and mentor a mid-level and a junior developer.</p>
+                    </li>
+                    <li>
+                        <p class="timeline-date">Jun 2023 – Jan 2026</p>
+                        <h3>Technical Consultant, Philips</h3>
+                        <p>Supported enterprise healthcare PACS for 5,000+ users across multiple sites: SQL Server migrations, DICOM, HL7, and EMR integrations, change management, and Python log-analysis automation.</p>
+                    </li>
+                    <li>
+                        <p class="timeline-date">Jun 2020 – Apr 2023</p>
+                        <h3>Technical Support Engineer II (SME), VMware</h3>
+                        <p>Subject-matter expert for ESXi, vCenter, and NSX, handling 600+ P1/P2 cases a year with root-cause analysis. Wrote runbooks adopted as global standards and mentored junior engineers.</p>
+                    </li>
+                    <li>
+                        <p class="timeline-date">2016 – 2022</p>
+                        <h3>Software Engineering Intern, Intel &middot; IT Apprentice, Colorado Early Colleges</h3>
+                        <p>Python and C# test automation at Intel; Active Directory, Windows Server, and DNS/DHCP for 500+ users at CEC.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+            <div class="container narrow">
+                <p class="section-label">Education</p>
+                <h2>Associate’s complete, B.S. in progress</h2>
+
+                <div class="edu-grid">
+                    <article class="info-card">
+                        <h3>Full Sail University</h3>
+                        <p class="edu-degree">B.S. Computer Science, AI concentration</p>
+                        <p class="edu-meta">In progress</p>
+                        <h4>Completed</h4>
+                        <ul>
+                            <li>Programming I &amp; II (C++)</li>
+                            <li>Systems Programming in C++: pointers, dynamic memory, templates, functional techniques</li>
+                            <li>Discrete Mathematics</li>
+                            <li>Project &amp; Portfolio I (Formula Fusion)</li>
+                            <li>General education coursework</li>
+                        </ul>
+                        <h4>In progress</h4>
+                        <ul>
+                            <li>Data Structures &amp; Algorithms (C++)</li>
+                        </ul>
+                    </article>
+                    <article class="info-card">
+                        <h3>Front Range Community College</h3>
+                        <p class="edu-degree">Associate’s Degree, Computer Science</p>
+                        <p class="edu-meta">Completed 2019 &middot; High honors</p>
+                        <h4>Self-study</h4>
+                        <ul>
+                            <li>Deep learning and ML fundamentals, using Hugging Face and Boot.dev</li>
+                            <li>Next up: PyTorch and TensorFlow</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="section">
+        <!-- CONTACT -->
+        <section id="contact" class="section alternate-background">
             <div class="container narrow contact-section">
                 <p class="section-label">Contact</p>
                 <h2>Let’s Connect</h2>
                 <p>
-                    I am always open to talking about software, infrastructure, and new opportunities. Reach me through any of the links below.
+                    I’m open to roles in applied AI engineering, solutions and technical account work, technical support, and site reliability. Reach me through any of the links below.
                 </p>
 
                 <div class="contact-links">
                     <a class="button primary" href="https://github.com/LaMonBliss" target="_blank" rel="noopener">GitHub</a>
                     <a class="button secondary" href="https://www.linkedin.com/in/lamonbliss" target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="button secondary" href="mailto:lamonbliss@gmail.com">Professional Email</a>
+                    <a class="button secondary" href="mailto:lamonbliss@gmail.com">Email</a>
+                    <a class="button secondary" href="assets/LaMonBliss_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
                 </div>
             </div>
         </section>
