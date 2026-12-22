@@ -502,6 +502,10 @@ section[id] {
     margin-top: 2rem;
 }
 
+.edu-grid .edu-span {
+    grid-column: 1 / -1;
+}
+
 .edu-grid ul {
     padding-left: 1.2rem;
     color: var(--muted);
